@@ -1,37 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
         <link rel="icon" type="image/png" href="/logo.png" />
         <link rel="apple-touch-icon" href="/logo.png" />
-        <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        <meta name="apple-mobile-web-app-title" content="ATL Laundry" />
         <meta name="theme-color" content="#1a7a4c" />
-        <title>At-Tauhid Laundry</title>
-        <meta name="description" content="Sistem Manajemen Laundry At-Tauhid" />
-        <meta name="author" content="Yayasan At-Tauhid" />
-
-        <!-- Open Graph Meta Tags -->
-        <meta property="og:title" content="At-Tauhid Laundry" />
-        <meta
-            property="og:description"
-            content="Sistem Manajemen Laundry At-Tauhid"
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:image" content="/logo.png" />
-
-        <meta name="twitter:card" content="summary" />
-        <meta name="twitter:site" content="@AtTauhid" />
-        <meta name="twitter:image" content="/logo.png" />
-
-        <!-- Midtrans Snap.js is now loaded dynamically via useMidtransConfig hook -->
-        <!-- This allows automatic switching between Sandbox and Production -->
+        <meta name="robots" content="noindex" />
+        <title>Laundry At-Tauhid sudah pindah ke Hijrah At-Tauhid</title>
+        <meta name="description" content="Layanan Laundry At-Tauhid kini ada di aplikasi Hijrah At-Tauhid." />
+        <style>
+            * { box-sizing: border-box; }
+            body {
+                margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+                font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+                background: #0f3d2e; color: #1f2937; padding: 24px 16px;
+            }
+            main { width: 100%; max-width: 420px; background: #fff; border-radius: 20px; padding: 28px 22px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+            img { width: 64px; height: 64px; display: block; margin: 0 auto 12px; }
+            h1 { font-size: 20px; text-align: center; margin: 0 0 8px; color: #0f3d2e; }
+            p { font-size: 15px; line-height: 1.5; text-align: center; margin: 0 0 20px; color: #4b5563; }
+            a.tombol {
+                display: block; text-decoration: none; text-align: center; border-radius: 14px;
+                padding: 14px 16px; margin-bottom: 12px; font-weight: 700; font-size: 16px;
+            }
+            a.ortu { background: #047857; color: #fff; }
+            a.petugas { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+            small { display: block; font-weight: 500; font-size: 13px; margin-top: 2px; opacity: .85; }
+            footer { text-align: center; font-size: 12px; color: #6b7280; margin-top: 8px; }
+        </style>
     </head>
-
     <body>
-        <div id="root"></div>
-        <script type="module" src="/src/main.tsx"></script>
+        <main>
+            <img src="/logo.png" alt="" />
+            <h1>Laundry sudah pindah</h1>
+            <p>Mulai 5 Desember 2026, tagihan laundry, saldo Wadiah, dan pembayaran ada di aplikasi <b>Hijrah At-Tauhid</b>. Silakan pilih:</p>
+            <a class="tombol ortu" href="https://app.hijrah-attauhid.or.id/portal/layanan/laundry">
+                Saya orang tua / wali
+                <small>Buka Portal Orang Tua → Layanan → Laundry</small>
+            </a>
+            <a class="tombol petugas" href="https://app.hijrah-attauhid.or.id/laundry">
+                Saya petugas, kasir, atau mitra
+                <small>Buka menu Laundry di aplikasi pegawai</small>
+            </a>
+            <footer>Saldo Wadiah dan tagihan yang belum dibayar sudah ikut dipindahkan.</footer>
+        </main>
     </body>
 </html>
